@@ -1,0 +1,29 @@
+* {
+  padding: 0px;
+  margin: 0px;
+}
+body {
+  background-color: rgb(164, 172, 123);
+}
+.container {
+  margin: 150px auto;
+  text-align: center;
+}
+#btn {
+  padding: 10px 20px;
+  background-color: rgb(5, 5, 5);
+  color: #fff;
+  border: none;
+  font-size: 24px;
+  border-radius: 20px;
+  box-shadow: 13px 10px 15px rgb(230, 228, 228);
+}
+#reset {
+  padding: 10px 20px;
+  background-color: rgb(5, 5, 5);
+  color: #fff;
+  border: none;
+  font-size: 24px;
+  border-radius: 20px;
+  box-shadow: 13px 10px 15px rgb(230, 228, 228);
+}
